@@ -1,13 +1,13 @@
 class Bhc < Formula
   desc "Basel Haskell Compiler - native code Haskell compiler"
   homepage "https://arcanist.sh/bhc/"
-  version "0.2.29"
+  version "0.2.35"
   license "BSD-3-Clause"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/arcanist-sh/bhc/releases/download/v0.2.29/bhc-aarch64-darwin.tar.gz"
-      sha256 "a8edfa733513a2e0ec7b66659fc8a860120f510325023d5a1492ea015896d5af"
+      url "https://github.com/arcanist-sh/bhc/releases/download/v0.2.35/bhc-aarch64-darwin.tar.gz"
+      sha256 "06038be0817215c68a7f409ea18be0a7bdaab89dd8ac90526be18e7abfc92927"
     else
       odie "bhc is not available for Intel Macs. Apple Silicon required."
     end
@@ -15,8 +15,8 @@ class Bhc < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/arcanist-sh/bhc/releases/download/v0.2.29/bhc-x86_64-linux.tar.gz"
-      sha256 "30c28319a73bb282e83095793d78aa3d6ee33e742b84f4c3eaf078ae89cad5ad"
+      url "https://github.com/arcanist-sh/bhc/releases/download/v0.2.35/bhc-x86_64-linux.tar.gz"
+      sha256 "f9e8e9849c60be08064395ba2624231a457832746f70547c7ae57fe70f28ef16"
     else
       odie "bhc is not available for Linux ARM. x86_64 required."
     end
