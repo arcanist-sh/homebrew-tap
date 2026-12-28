@@ -1,26 +1,26 @@
 class Hx < Formula
   desc "Whole Haskell toolchain in one fast binary"
   homepage "https://arcanist.sh/hx/"
-  version "0.11.0"
+  version "0.12.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/arcanist-sh/hx/releases/download/v0.11.0/hx-v0.11.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a35658b529de9484805b4ac12df4e87b75d079abaf0ef737f84de57c49236ee5"
+      url "https://github.com/arcanist-sh/hx/releases/download/v0.12.0/hx-v0.12.0-aarch64-apple-darwin.tar.gz"
+      sha256 "c104985e6455457a6118bca61c448b16ace65370bb6cadf90bd32ba6c69d31b6"
     else
-      url "https://github.com/arcanist-sh/hx/releases/download/v0.11.0/hx-v0.11.0-x86_64-apple-darwin.tar.gz"
-      sha256 "a6184ee81906a4887242fad10e98460599c8b7d9e31e520f59cdf7e9bd646306"
+      url "https://github.com/arcanist-sh/hx/releases/download/v0.12.0/hx-v0.12.0-x86_64-apple-darwin.tar.gz"
+      sha256 "7cd35dc91225674ac91b3885bc6e4b12bab46842ca5d2bb2b4a5a05f944fd897"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/arcanist-sh/hx/releases/download/v0.11.0/hx-v0.11.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c60dd15a68d1fb343ec0909f32c1e75ac827cb8d3fa778a6b6d50b4cd912b423"
+      url "https://github.com/arcanist-sh/hx/releases/download/v0.12.0/hx-v0.12.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "aa5252b22e32436d147ba662f9e589c9ea99d75664df3df4a9ea97626be82ad8"
     else
-      url "https://github.com/arcanist-sh/hx/releases/download/v0.11.0/hx-v0.11.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1342cf60ac338e258293aaf0c3ff758a91398d1b84f46684ad5b671423971a20"
+      url "https://github.com/arcanist-sh/hx/releases/download/v0.12.0/hx-v0.12.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "88ed5aa142ed45515263432d13ab6bb725af294ce74eb5f6ed085fea4ad1b595"
     end
   end
 
